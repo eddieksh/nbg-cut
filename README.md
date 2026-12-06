@@ -1,18 +1,18 @@
 # Site NBG Cut — GitHub Pages
 
-Site estático (HTML/CSS/JS, sem backend) da NBG Cut, versão 1.23.0.
+Site estático (HTML/CSS/JS, sem backend) da NBG Cut, versão 1.27.3.
 
 URL final: **https://eddieksh.github.io/nbg-cut/**
 
 ## Arquivos
 
-- `index.html` — página inicial: o que o app faz, Como funciona, download v1.23.0 com SHA-256, planos e preços, FAQ
+- `index.html` — página inicial: o que o app faz, Como funciona, download do launcher com SHA-256 nas notas da release, planos e preços, FAQ
 - `styles.css` — visual responsivo
 - `script.js` — botões de compra (avisa se o link ainda não foi configurado)
-- `config.js` — **links de pagamento do Mercado Pago (a configurar)**
+- `config.js` — **links de pagamento do Mercado Pago (ativos)**
 - `.nojekyll` — necessário para o GitHub Pages servir os arquivos como estão
 
-## Planos no site (iguais aos do app 1.23.0)
+## Planos no site (iguais aos do app 1.27.3)
 
 | Plano | Preço |
 |---|---|
@@ -21,16 +21,16 @@ URL final: **https://eddieksh.github.io/nbg-cut/**
 | Pro Anual | R$ 249/ano (R$ 20,75/mês) |
 | Vitalício | R$ 497 — primeiros 100, depois R$ 697 |
 
-Download: https://github.com/eddieksh/nbg-cut/releases/tag/v1.23.0
-SHA-256: `4ef9fe14097c013b88b548cc967abbb140e74a1b9bd5672e2ea6ce6db8c3a7fd`
+Download: https://github.com/eddieksh/nbg-cut/releases/latest
+SHA-256: nas notas da release (https://github.com/eddieksh/nbg-cut/releases/latest)
 
-## Pagamento — placeholder, NÃO inventado
+## Pagamento
 
 Os botões de compra apontam para `config.js` → `window.NBG_CUT_PAGAMENTO`.
-Hoje os três valores estão em `null`. Preencha com os `init_point` gerados pelo
-servidor de licenças (`workspace/nbg-cut-licenca-mercadopago/`, `POST /admin/criar-cobranca`)
-depois de ativar as credenciais de produção no Mercado Pago. Enquanto estiverem
-em `null`, o botão mostra um aviso e não leva a lugar nenhum.
+Os três links já estão ativos (gerados pelo servidor de licenças,
+`POST /admin/criar-cobranca`, depois da ativação das credenciais de produção
+no Mercado Pago). Se um link ficar em `null`, o botão mostra um aviso e não
+leva a lugar nenhum.
 
 ## Publicação no GitHub Pages (repositório público eddieksh/nbg-cut)
 
