@@ -11,5 +11,5 @@ window.NBG_CUT_PAGAMENTO = {
   // Vitalício Fundador na Kiwify: cole aqui o link do checkout do produto (Kiwify → produto → Links)
   fundador: "https://pay.kiwify.com.br/YBCSiAs",
   // vídeo de 20 s "Como abrir no Windows" (.mp4 publicado no GitHub ou outro link direto)
-  videoWindows: ""
+  videoWindows: "midia/nbg-cut-como-abrir-windows.mp4"
 };

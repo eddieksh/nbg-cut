@@ -22,6 +22,10 @@ document.querySelectorAll('.btn-comprar').forEach(function (botao) {
 (function () {
   var url = (window.NBG_CUT_PAGAMENTO || {}).videoWindows, alvo = document.getElementById('video-windows');
   if (!url || !alvo) return;
-  var v = document.createElement('video'); v.src = url; v.controls = true; v.muted = true; v.playsInline = true; v.preload = 'metadata';
+  var v = document.createElement('video'); v.src = url; v.controls = true; v.muted = true; v.playsInline = true; v.loop = true; v.preload = 'metadata';
+  v.poster = url.replace(/\.mp4$/, '.jpg'); v.setAttribute('aria-label', 'Vídeo: como abrir o NBG Cut no Windows');
+  v.style.cssText = 'width:100%;max-width:880px;display:block;margin:18px auto 0;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.45)';
+  // toca sozinho (sem som) quando aparece na tela, pausa quando sai
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) v.play().catch(function () {}); else v.pause(); }); }, { threshold: .5 }).observe(v);
   alvo.appendChild(v);
 })();
