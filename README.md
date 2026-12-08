@@ -2,7 +2,7 @@
 
 Site estático (HTML/CSS/JS, sem backend) da NBG Cut, versão 1.27.3.
 
-URL final: **https://eddieksh.github.io/nbg-cut/**
+URL final: **https://nbgcut.pages.dev/ (cópia em https://eddieksh.github.io/nbg-cut/)**
 
 ## Arquivos
 
@@ -46,7 +46,7 @@ desse repositório público, que é a forma que não mexe no workflow de release
 2. No repositório, vá em **Settings → Pages**.
 3. Em **Build and deployment → Source**, escolha **Deploy from a branch**.
 4. Em **Branch**, escolha **`gh-pages`** e pasta **`/ (root)`**. Salve.
-5. Aguarde 1–2 minutos. O site fica em **https://eddieksh.github.io/nbg-cut/**
+5. Aguarde 1–2 minutos. O site fica em **https://nbgcut.pages.dev/ (cópia em https://eddieksh.github.io/nbg-cut/)**
 
 ### Depois de publicar
 
