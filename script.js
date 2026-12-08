@@ -14,6 +14,14 @@ document.querySelectorAll('.btn-comprar').forEach(function (botao) {
   }
   botao.addEventListener('click', function (evento) {
     evento.preventDefault();
-    alert('Pagamento em breve: o link de compra do plano ' + plano + ' ainda está sendo configurado no Mercado Pago. Baixe o app grátis e aproveite o teste Pro de 7 dias.');
+    alert('Pagamento em breve: o link de compra deste plano ainda está sendo configurado. Baixe o app grátis e aproveite o teste Pro de 7 dias.');
   });
 });
+
+// vídeo de 20 s do aviso do Windows (config.js: videoWindows = URL de um .mp4)
+(function () {
+  var url = (window.NBG_CUT_PAGAMENTO || {}).videoWindows, alvo = document.getElementById('video-windows');
+  if (!url || !alvo) return;
+  var v = document.createElement('video'); v.src = url; v.controls = true; v.muted = true; v.playsInline = true; v.preload = 'metadata';
+  alvo.appendChild(v);
+})();
